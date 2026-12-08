@@ -15,18 +15,16 @@
   <a href="https://bagdar-tau.vercel.app"><img src="assets/cards/bagdar.svg" width="49%" alt="Бағдар — маршрут поступления" /></a>
   <a href="https://synaq-pi.vercel.app"><img src="assets/cards/synaq.svg" width="49%" alt="Synaq — найди ошибку ИИ-стажёра" /></a>
   <a href="https://secret-santa-tau-liard.vercel.app"><img src="assets/cards/secret-santa.svg" width="49%" alt="Тайный Санта" /></a>
-  <a href="https://winter-ball-gamma.vercel.app"><img src="assets/cards/winter-ball.svg" width="49%" alt="Winter Ball 2026" /></a>
-  <a href="https://plantsense-ai.vercel.app"><img src="assets/cards/plantsense-ai.svg" width="49%" alt="PlantSense AI" /></a>
   <a href="https://github.com/stingersonx228/BeeSting"><img src="assets/cards/BeeSting.svg" width="49%" alt="BeeSting — аудит безопасности Supabase" /></a>
+  <a href="https://github.com/stingersonx228/claude-skills/tree/main/hackathon-sprint"><img src="assets/cards/hackathon-sprint.svg" width="49%" alt="hackathon-sprint — плейбук хакатона для Claude Code" /></a>
+  <a href="https://github.com/stingersonx228/claude-skills/tree/main/jury-audit"><img src="assets/cards/jury-audit.svg" width="49%" alt="jury-audit — аудит продукта глазами жюри" /></a>
 </p>
 
 <p align="center">
-  <sub>Карточка ведёт на живое демо. Код: 
+  <sub>Проекты ведут на живое демо, скиллы — в репозиторий. Код:
   <a href="https://github.com/stingersonx228/bagdar">bagdar</a> ·
   <a href="https://github.com/stingersonx228/synaq">synaq</a> ·
   <a href="https://github.com/stingersonx228/secret-santa">secret-santa</a> ·
-  <a href="https://github.com/stingersonx228/winter-ball">winter-ball</a> ·
-  <a href="https://github.com/stingersonx228/plantsense-ai">plantsense-ai</a> ·
   <a href="https://github.com/stingersonx228/claude-skills">claude-skills</a></sub>
 </p>
 
