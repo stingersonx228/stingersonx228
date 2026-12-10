@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="stingersonx228 — делаю веб-продукты от идеи до прода" />
+  <img src="assets/header.svg" width="100%" alt="stingersonx228 — making sum stuff for hackathons and my projects" />
 </p>
 
 <p align="center">
-  Student & Developer. I like wasting my tokens on hackathons<br/>
+  Student & Developer. I like wasting my tokens on hackathons.<br/>
   Claude Monster
 </p>
 
@@ -28,14 +28,14 @@
   <a href="https://github.com/stingersonx228/claude-skills">claude-skills</a></sub>
 </p>
 
-## 🧰 Стек
+## 🧰 Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,supabase,postgres,vercel&theme=dark&perline=7" alt="TypeScript, Next.js, React, Tailwind, Supabase, Postgres, Vercel" /><br/>
   <img src="https://skillicons.dev/icons?i=python,flutter,cs,arduino,git,figma&theme=dark&perline=6" alt="Python, Flutter, C#, Arduino, Git, Figma" />
 </p>
 
-## 🧠 Как я работаю
+## 🧠 How i work:
 
 ```ts
 const me = {
@@ -50,7 +50,7 @@ const me = {
 } as const;
 ```
 
-## 🐍 Активность
+## 🐍 Activity
 
 <p align="center">
   <picture>
@@ -62,4 +62,4 @@ const me = {
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-<p align="center"><sub>Змейка обновляется каждый день через GitHub Actions</sub></p>
+<p align="center"><sub>snake snake snake</sub></p>
