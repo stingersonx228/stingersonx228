@@ -9,7 +9,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## ⚡ Проекты
+## ⚡ Projects
 
 <p align="center">
   <a href="https://bagdar-tau.vercel.app"><img src="assets/cards/bagdar.svg" width="49%" alt="Бағдар — маршрут поступления" /></a>
