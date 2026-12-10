@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  Студент и разработчик. Собираю продукты на хакатонах и довожу их до живого прода:<br/>
-  edtech, ИИ-сервисы и штуки, которыми пользуются реальные люди.
+  Student & Developer. I like wasting my tokens on hackathons<br/>
+  Claude Monster
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
